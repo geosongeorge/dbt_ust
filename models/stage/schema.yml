@@ -1,0 +1,7 @@
+models:
+  - name: stg_nations
+    coulumns:
+     tests:
+          - dbt_utils.not_accepted_values:
+              arguments:
+                values: ['Barcelona', 'New York']
